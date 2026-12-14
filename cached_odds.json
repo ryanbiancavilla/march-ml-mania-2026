@@ -635714,50 +635714,50 @@
         {
           "key": "betonlineag",
           "title": "BetOnline.ag",
-          "last_update": "2026-12-14T09:45:27Z",
+          "last_update": "2026-12-14T13:12:25Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Queens University Royals",
-                  "price": -220
+                  "price": -255
                 },
                 {
                   "name": "Sacred Heart Pioneers",
-                  "price": 186
+                  "price": 211
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Queens University Royals",
-                  "price": 100,
-                  "point": -7.0
+                  "price": -105,
+                  "point": -6.5
                 },
                 {
                   "name": "Sacred Heart Pioneers",
-                  "price": -120,
-                  "point": 7.0
+                  "price": -115,
+                  "point": 6.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -115,
+                  "price": -110,
                   "point": 167.0
                 },
                 {
                   "name": "Under",
-                  "price": -105,
+                  "price": -110,
                   "point": 167.0
                 }
               ]
@@ -635767,50 +635767,50 @@
         {
           "key": "lowvig",
           "title": "LowVig.ag",
-          "last_update": "2026-12-14T09:45:15Z",
+          "last_update": "2026-12-14T13:12:43Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "Queens University Royals",
-                  "price": -220
+                  "price": -255
                 },
                 {
                   "name": "Sacred Heart Pioneers",
-                  "price": 186
+                  "price": 211
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "Queens University Royals",
-                  "price": 104,
-                  "point": -7.0
+                  "price": -101,
+                  "point": -6.5
                 },
                 {
                   "name": "Sacred Heart Pioneers",
-                  "price": -116,
-                  "point": 7.0
+                  "price": -111,
+                  "point": 6.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -113,
+                  "price": -108,
                   "point": 167.0
                 },
                 {
                   "name": "Under",
-                  "price": -103,
+                  "price": -108,
                   "point": 167.0
                 }
               ]
@@ -635820,25 +635820,25 @@
         {
           "key": "betmgm",
           "title": "BetMGM",
-          "last_update": "2026-12-14T09:45:40Z",
+          "last_update": "2026-12-14T13:11:11Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Queens University Royals",
-                  "price": -225
+                  "price": -250
                 },
                 {
                   "name": "Sacred Heart Pioneers",
-                  "price": 185
+                  "price": 200
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Queens University Royals",
@@ -635854,17 +635854,17 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -105,
-                  "point": 167.5
+                  "price": -115,
+                  "point": 166.5
                 },
                 {
                   "name": "Under",
-                  "price": -115,
-                  "point": 167.5
+                  "price": -105,
+                  "point": 166.5
                 }
               ]
             }
@@ -635873,25 +635873,25 @@
         {
           "key": "draftkings",
           "title": "DraftKings",
-          "last_update": "2026-12-14T09:45:51Z",
+          "last_update": "2026-12-14T13:12:49Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Queens University Royals",
-                  "price": -225
+                  "price": -247
                 },
                 {
                   "name": "Sacred Heart Pioneers",
-                  "price": 184
+                  "price": 201
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Queens University Royals",
@@ -635907,17 +635907,17 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -108,
-                  "point": 167.5
+                  "price": -110,
+                  "point": 166.5
                 },
                 {
                   "name": "Under",
-                  "price": -112,
-                  "point": 167.5
+                  "price": -110,
+                  "point": 166.5
                 }
               ]
             }
@@ -635926,50 +635926,50 @@
         {
           "key": "betrivers",
           "title": "BetRivers",
-          "last_update": "2026-12-14T09:45:26Z",
+          "last_update": "2026-12-14T13:12:34Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Queens University Royals",
-                  "price": -250
+                  "price": -265
                 },
                 {
                   "name": "Sacred Heart Pioneers",
-                  "price": 200
+                  "price": 205
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Queens University Royals",
-                  "price": -113,
+                  "price": -114,
                   "point": -5.5
                 },
                 {
                   "name": "Sacred Heart Pioneers",
-                  "price": -110,
+                  "price": -109,
                   "point": 5.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -115,
+                  "price": -114,
                   "point": 166.5
                 },
                 {
                   "name": "Under",
-                  "price": -108,
+                  "price": -109,
                   "point": 166.5
                 }
               ]
@@ -635979,11 +635979,11 @@
         {
           "key": "fanduel",
           "title": "FanDuel",
-          "last_update": "2026-12-14T09:45:12Z",
+          "last_update": "2026-12-14T13:12:09Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Queens University Royals",
@@ -635997,7 +635997,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Queens University Royals",
@@ -636013,7 +636013,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -636032,25 +636032,25 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-14T09:42:24Z",
+          "last_update": "2026-12-14T13:09:56Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Queens University Royals",
-                  "price": -225
+                  "price": -245
                 },
                 {
                   "name": "Sacred Heart Pioneers",
-                  "price": 185
+                  "price": 205
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Queens University Royals",
@@ -636066,16 +636066,16 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -110,
+                  "price": 100,
                   "point": 167.5
                 },
                 {
                   "name": "Under",
-                  "price": -110,
+                  "price": -120,
                   "point": 167.5
                 }
               ]
@@ -636095,27 +636095,27 @@
         {
           "key": "betonlineag",
           "title": "BetOnline.ag",
-          "last_update": "2026-12-14T09:45:27Z",
+          "last_update": "2026-12-14T13:12:25Z",
           "markets": [
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Cincinnati Bearcats",
                   "price": -110,
-                  "point": -30.0
+                  "point": -31.0
                 },
                 {
                   "name": "Stetson Hatters",
                   "price": -110,
-                  "point": 30.0
+                  "point": 31.0
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -636134,27 +636134,27 @@
         {
           "key": "lowvig",
           "title": "LowVig.ag",
-          "last_update": "2026-12-14T09:45:15Z",
+          "last_update": "2026-12-14T13:12:43Z",
           "markets": [
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "Cincinnati Bearcats",
                   "price": -106,
-                  "point": -30.0
+                  "point": -31.0
                 },
                 {
                   "name": "Stetson Hatters",
                   "price": -106,
-                  "point": 30.0
+                  "point": 31.0
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -636173,36 +636173,36 @@
         {
           "key": "betmgm",
           "title": "BetMGM",
-          "last_update": "2026-12-14T09:45:40Z",
+          "last_update": "2026-12-14T13:11:11Z",
           "markets": [
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Cincinnati Bearcats",
-                  "price": -105,
+                  "price": -115,
                   "point": -30.5
                 },
                 {
                   "name": "Stetson Hatters",
-                  "price": -115,
+                  "price": -105,
                   "point": 30.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -115,
+                  "price": -110,
                   "point": 147.5
                 },
                 {
                   "name": "Under",
-                  "price": -105,
+                  "price": -110,
                   "point": 147.5
                 }
               ]
@@ -636212,36 +636212,36 @@
         {
           "key": "draftkings",
           "title": "DraftKings",
-          "last_update": "2026-12-14T09:45:51Z",
+          "last_update": "2026-12-14T13:12:49Z",
           "markets": [
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Cincinnati Bearcats",
-                  "price": -105,
+                  "price": -116,
                   "point": -30.5
                 },
                 {
                   "name": "Stetson Hatters",
-                  "price": -115,
+                  "price": -104,
                   "point": 30.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -116,
+                  "price": -107,
                   "point": 147.5
                 },
                 {
                   "name": "Under",
-                  "price": -105,
+                  "price": -113,
                   "point": 147.5
                 }
               ]
@@ -636251,15 +636251,15 @@
         {
           "key": "fanduel",
           "title": "FanDuel",
-          "last_update": "2026-12-14T09:45:12Z",
+          "last_update": "2026-12-14T13:12:09Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Cincinnati Bearcats",
-                  "price": -50000
+                  "price": -100000
                 },
                 {
                   "name": "Stetson Hatters",
@@ -636269,7 +636269,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Cincinnati Bearcats",
@@ -636285,7 +636285,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -636304,36 +636304,36 @@
         {
           "key": "betrivers",
           "title": "BetRivers",
-          "last_update": "2026-12-14T09:45:26Z",
+          "last_update": "2026-12-14T13:12:34Z",
           "markets": [
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Cincinnati Bearcats",
-                  "price": -110,
+                  "price": -107,
                   "point": -30.5
                 },
                 {
                   "name": "Stetson Hatters",
-                  "price": -113,
+                  "price": -117,
                   "point": 30.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -113,
+                  "price": -110,
                   "point": 147.5
                 },
                 {
                   "name": "Under",
-                  "price": -110,
+                  "price": -113,
                   "point": 147.5
                 }
               ]
@@ -636353,50 +636353,50 @@
         {
           "key": "fanduel",
           "title": "FanDuel",
-          "last_update": "2026-12-14T09:45:12Z",
+          "last_update": "2026-12-14T13:12:09Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Howard Bison",
-                  "price": -104
+                  "price": -108
                 },
                 {
                   "name": "Towson Tigers",
-                  "price": -115
+                  "price": -110
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Howard Bison",
-                  "price": -118,
+                  "price": -122,
                   "point": 1.5
                 },
                 {
                   "name": "Towson Tigers",
-                  "price": -104,
+                  "price": 100,
                   "point": -1.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -105,
+                  "price": -106,
                   "point": 137.5
                 },
                 {
                   "name": "Under",
-                  "price": -115,
+                  "price": -114,
                   "point": 137.5
                 }
               ]
@@ -636406,11 +636406,11 @@
         {
           "key": "betmgm",
           "title": "BetMGM",
-          "last_update": "2026-12-14T09:45:40Z",
+          "last_update": "2026-12-14T13:11:11Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Howard Bison",
@@ -636424,7 +636424,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Howard Bison",
@@ -636440,7 +636440,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -636459,41 +636459,41 @@
         {
           "key": "betrivers",
           "title": "BetRivers",
-          "last_update": "2026-12-14T09:45:26Z",
+          "last_update": "2026-12-14T13:12:34Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Howard Bison",
-                  "price": -109
+                  "price": -108
                 },
                 {
                   "name": "Towson Tigers",
-                  "price": -113
+                  "price": -114
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Howard Bison",
-                  "price": -130,
+                  "price": -129,
                   "point": 1.5
                 },
                 {
                   "name": "Towson Tigers",
-                  "price": 105,
+                  "price": 104,
                   "point": -1.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -636512,11 +636512,11 @@
         {
           "key": "draftkings",
           "title": "DraftKings",
-          "last_update": "2026-12-14T09:45:51Z",
+          "last_update": "2026-12-14T13:12:49Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Howard Bison",
@@ -636530,32 +636530,32 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Howard Bison",
-                  "price": -125,
+                  "price": -117,
                   "point": 1.5
                 },
                 {
                   "name": "Towson Tigers",
-                  "price": 103,
+                  "price": -103,
                   "point": -1.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -110,
+                  "price": -106,
                   "point": 137.5
                 },
                 {
                   "name": "Under",
-                  "price": -110,
+                  "price": -114,
                   "point": 137.5
                 }
               ]
@@ -636565,11 +636565,11 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-14T09:42:24Z",
+          "last_update": "2026-12-14T13:09:56Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Howard Bison",
@@ -636583,32 +636583,32 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Howard Bison",
-                  "price": -125,
+                  "price": -115,
                   "point": 1.5
                 },
                 {
                   "name": "Towson Tigers",
-                  "price": 105,
+                  "price": -105,
                   "point": -1.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -110,
+                  "price": -105,
                   "point": 137.5
                 },
                 {
                   "name": "Under",
-                  "price": -110,
+                  "price": -115,
                   "point": 137.5
                 }
               ]
@@ -636628,11 +636628,11 @@
         {
           "key": "betonlineag",
           "title": "BetOnline.ag",
-          "last_update": "2026-12-14T09:45:27Z",
+          "last_update": "2026-12-14T13:12:25Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Northwestern St Demons",
@@ -636646,7 +636646,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Northwestern St Demons",
@@ -636662,16 +636662,16 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -103,
+                  "price": -110,
                   "point": 130.5
                 },
                 {
                   "name": "Under",
-                  "price": -117,
+                  "price": -110,
                   "point": 130.5
                 }
               ]
@@ -636681,11 +636681,11 @@
         {
           "key": "lowvig",
           "title": "LowVig.ag",
-          "last_update": "2026-12-14T09:45:15Z",
+          "last_update": "2026-12-14T13:12:43Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "Northwestern St Demons",
@@ -636699,7 +636699,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "Northwestern St Demons",
@@ -636715,16 +636715,16 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -101,
+                  "price": -108,
                   "point": 130.5
                 },
                 {
                   "name": "Under",
-                  "price": -115,
+                  "price": -108,
                   "point": 130.5
                 }
               ]
@@ -636734,11 +636734,11 @@
         {
           "key": "draftkings",
           "title": "DraftKings",
-          "last_update": "2026-12-14T09:45:51Z",
+          "last_update": "2026-12-14T13:12:49Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Northwestern St Demons",
@@ -636752,7 +636752,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Northwestern St Demons",
@@ -636768,7 +636768,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -636787,11 +636787,11 @@
         {
           "key": "betmgm",
           "title": "BetMGM",
-          "last_update": "2026-12-14T09:45:40Z",
+          "last_update": "2026-12-14T13:11:11Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Northwestern St Demons",
@@ -636799,13 +636799,13 @@
                 },
                 {
                   "name": "Tenn-Martin Skyhawks",
-                  "price": -475
+                  "price": -450
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Northwestern St Demons",
@@ -636821,16 +636821,16 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -105,
+                  "price": -110,
                   "point": 130.5
                 },
                 {
                   "name": "Under",
-                  "price": -115,
+                  "price": -110,
                   "point": 130.5
                 }
               ]
@@ -636840,11 +636840,11 @@
         {
           "key": "betrivers",
           "title": "BetRivers",
-          "last_update": "2026-12-14T09:45:26Z",
+          "last_update": "2026-12-14T13:12:34Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Northwestern St Demons",
@@ -636858,7 +636858,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Northwestern St Demons",
@@ -636874,16 +636874,16 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -113,
+                  "price": -112,
                   "point": 130.5
                 },
                 {
                   "name": "Under",
-                  "price": -110,
+                  "price": -112,
                   "point": 130.5
                 }
               ]
@@ -636893,11 +636893,11 @@
         {
           "key": "fanduel",
           "title": "FanDuel",
-          "last_update": "2026-12-14T09:45:12Z",
+          "last_update": "2026-12-14T13:12:09Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Northwestern St Demons",
@@ -636911,7 +636911,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Northwestern St Demons",
@@ -636927,16 +636927,16 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -108,
+                  "price": -110,
                   "point": 130.5
                 },
                 {
                   "name": "Under",
-                  "price": -112,
+                  "price": -110,
                   "point": 130.5
                 }
               ]
@@ -636946,11 +636946,11 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-14T09:42:24Z",
+          "last_update": "2026-12-14T13:09:56Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Northwestern St Demons",
@@ -636964,7 +636964,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Northwestern St Demons",
@@ -636980,7 +636980,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -637009,27 +637009,41 @@
         {
           "key": "betonlineag",
           "title": "BetOnline.ag",
-          "last_update": "2026-12-14T09:45:27Z",
+          "last_update": "2026-12-14T13:12:25Z",
           "markets": [
             {
-              "key": "spreads",
-              "last_update": "2026-12-14T09:45:27Z",
+              "key": "h2h",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Belmont Bruins",
-                  "price": -115,
+                  "price": -104
+                },
+                {
+                  "name": "Charleston Cougars",
+                  "price": -116
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-14T13:12:25Z",
+              "outcomes": [
+                {
+                  "name": "Belmont Bruins",
+                  "price": -110,
                   "point": 1.0
                 },
                 {
                   "name": "Charleston Cougars",
-                  "price": -105,
+                  "price": -110,
                   "point": -1.0
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -637048,27 +637062,41 @@
         {
           "key": "lowvig",
           "title": "LowVig.ag",
-          "last_update": "2026-12-14T09:45:15Z",
+          "last_update": "2026-12-14T13:12:43Z",
           "markets": [
             {
-              "key": "spreads",
-              "last_update": "2026-12-14T09:45:15Z",
+              "key": "h2h",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "Belmont Bruins",
-                  "price": -111,
+                  "price": -104
+                },
+                {
+                  "name": "Charleston Cougars",
+                  "price": -116
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-14T13:12:43Z",
+              "outcomes": [
+                {
+                  "name": "Belmont Bruins",
+                  "price": -106,
                   "point": 1.0
                 },
                 {
                   "name": "Charleston Cougars",
-                  "price": -101,
+                  "price": -106,
                   "point": -1.0
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -637087,41 +637115,41 @@
         {
           "key": "betmgm",
           "title": "BetMGM",
-          "last_update": "2026-12-14T09:45:40Z",
+          "last_update": "2026-12-14T13:11:11Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Belmont Bruins",
-                  "price": 105
+                  "price": -110
                 },
                 {
                   "name": "Charleston Cougars",
-                  "price": -130
+                  "price": -110
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Belmont Bruins",
-                  "price": -105,
+                  "price": -120,
                   "point": 1.5
                 },
                 {
                   "name": "Charleston Cougars",
-                  "price": -115,
+                  "price": 100,
                   "point": -1.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -637140,25 +637168,25 @@
         {
           "key": "draftkings",
           "title": "DraftKings",
-          "last_update": "2026-12-14T09:45:51Z",
+          "last_update": "2026-12-14T13:12:49Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Belmont Bruins",
-                  "price": -102
+                  "price": -105
                 },
                 {
                   "name": "Charleston Cougars",
-                  "price": -119
+                  "price": -115
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Belmont Bruins",
@@ -637174,7 +637202,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -637193,41 +637221,41 @@
         {
           "key": "fanduel",
           "title": "FanDuel",
-          "last_update": "2026-12-14T09:45:12Z",
+          "last_update": "2026-12-14T13:12:09Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Belmont Bruins",
-                  "price": 104
+                  "price": -110
                 },
                 {
                   "name": "Charleston Cougars",
-                  "price": -126
+                  "price": -110
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Belmont Bruins",
-                  "price": 104,
-                  "point": -0.5
+                  "price": -122,
+                  "point": 1.5
                 },
                 {
                   "name": "Charleston Cougars",
-                  "price": -128,
-                  "point": 0.5
+                  "price": 100,
+                  "point": -1.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -637246,11 +637274,11 @@
         {
           "key": "betrivers",
           "title": "BetRivers",
-          "last_update": "2026-12-14T09:45:26Z",
+          "last_update": "2026-12-14T13:12:34Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Belmont Bruins",
@@ -637258,38 +637286,38 @@
                 },
                 {
                   "name": "Charleston Cougars",
-                  "price": -117
+                  "price": -118
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Belmont Bruins",
-                  "price": -125,
+                  "price": -122,
                   "point": 1.5
                 },
                 {
                   "name": "Charleston Cougars",
-                  "price": 102,
+                  "price": 100,
                   "point": -1.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -108,
+                  "price": -109,
                   "point": 154.5
                 },
                 {
                   "name": "Under",
-                  "price": -115,
+                  "price": -114,
                   "point": 154.5
                 }
               ]
@@ -637299,11 +637327,11 @@
         {
           "key": "betus",
           "title": "BetUS",
-          "last_update": "2026-12-14T09:45:12Z",
+          "last_update": "2026-12-14T13:12:10Z",
           "markets": [
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:10Z",
               "outcomes": [
                 {
                   "name": "Belmont Bruins",
@@ -637319,7 +637347,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:10Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -637338,11 +637366,11 @@
         {
           "key": "mybookieag",
           "title": "MyBookie.ag",
-          "last_update": "2026-12-14T09:44:19Z",
+          "last_update": "2026-12-14T13:11:46Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:44:19Z",
+              "last_update": "2026-12-14T13:11:46Z",
               "outcomes": [
                 {
                   "name": "Belmont Bruins",
@@ -637356,7 +637384,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:44:19Z",
+              "last_update": "2026-12-14T13:11:46Z",
               "outcomes": [
                 {
                   "name": "Belmont Bruins",
@@ -637372,7 +637400,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:44:19Z",
+              "last_update": "2026-12-14T13:11:46Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -637391,41 +637419,41 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-14T09:42:24Z",
+          "last_update": "2026-12-14T13:09:56Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Belmont Bruins",
-                  "price": -105
+                  "price": -110
                 },
                 {
                   "name": "Charleston Cougars",
-                  "price": -115
+                  "price": -110
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Belmont Bruins",
-                  "price": -110,
+                  "price": -115,
                   "point": 1.0
                 },
                 {
                   "name": "Charleston Cougars",
-                  "price": -110,
+                  "price": -105,
                   "point": -1.0
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -637454,11 +637482,11 @@
         {
           "key": "betonlineag",
           "title": "BetOnline.ag",
-          "last_update": "2026-12-14T09:45:27Z",
+          "last_update": "2026-12-14T13:12:25Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Winthrop Eagles",
@@ -637472,7 +637500,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Winthrop Eagles",
@@ -637488,16 +637516,16 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -115,
+                  "price": -110,
                   "point": 160.5
                 },
                 {
                   "name": "Under",
-                  "price": -105,
+                  "price": -110,
                   "point": 160.5
                 }
               ]
@@ -637507,11 +637535,11 @@
         {
           "key": "lowvig",
           "title": "LowVig.ag",
-          "last_update": "2026-12-14T09:45:15Z",
+          "last_update": "2026-12-14T13:12:43Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "Winthrop Eagles",
@@ -637525,7 +637553,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "Winthrop Eagles",
@@ -637541,16 +637569,16 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -113,
+                  "price": -108,
                   "point": 160.5
                 },
                 {
                   "name": "Under",
-                  "price": -103,
+                  "price": -108,
                   "point": 160.5
                 }
               ]
@@ -637560,11 +637588,11 @@
         {
           "key": "betmgm",
           "title": "BetMGM",
-          "last_update": "2026-12-14T09:45:40Z",
+          "last_update": "2026-12-14T13:11:11Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Winthrop Eagles",
@@ -637578,7 +637606,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Winthrop Eagles",
@@ -637594,7 +637622,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -637613,11 +637641,11 @@
         {
           "key": "draftkings",
           "title": "DraftKings",
-          "last_update": "2026-12-14T09:45:51Z",
+          "last_update": "2026-12-14T13:12:49Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Winthrop Eagles",
@@ -637631,7 +637659,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Winthrop Eagles",
@@ -637647,7 +637675,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -637666,15 +637694,15 @@
         {
           "key": "fanduel",
           "title": "FanDuel",
-          "last_update": "2026-12-14T09:45:12Z",
+          "last_update": "2026-12-14T13:12:09Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Winthrop Eagles",
-                  "price": 1600
+                  "price": 2000
                 },
                 {
                   "name": "Wyoming Cowboys",
@@ -637684,7 +637712,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Winthrop Eagles",
@@ -637700,7 +637728,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -637719,41 +637747,27 @@
         {
           "key": "betrivers",
           "title": "BetRivers",
-          "last_update": "2026-12-14T09:45:26Z",
+          "last_update": "2026-12-14T13:12:34Z",
           "markets": [
             {
-              "key": "h2h",
-              "last_update": "2026-12-14T09:45:26Z",
-              "outcomes": [
-                {
-                  "name": "Winthrop Eagles",
-                  "price": 1400
-                },
-                {
-                  "name": "Wyoming Cowboys",
-                  "price": -10000
-                }
-              ]
-            },
-            {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Winthrop Eagles",
-                  "price": -118,
+                  "price": -117,
                   "point": 21.5
                 },
                 {
                   "name": "Wyoming Cowboys",
-                  "price": -106,
+                  "price": -107,
                   "point": -21.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -637772,11 +637786,11 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-14T09:42:24Z",
+          "last_update": "2026-12-14T13:09:56Z",
           "markets": [
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Winthrop Eagles",
@@ -637792,7 +637806,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -637821,11 +637835,11 @@
         {
           "key": "betonlineag",
           "title": "BetOnline.ag",
-          "last_update": "2026-12-14T09:45:27Z",
+          "last_update": "2026-12-14T13:12:25Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Cal Baptist Lancers",
@@ -637839,7 +637853,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Cal Baptist Lancers",
@@ -637855,17 +637869,17 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Over",
                   "price": -110,
-                  "point": 142.0
+                  "point": 142.5
                 },
                 {
                   "name": "Under",
                   "price": -110,
-                  "point": 142.0
+                  "point": 142.5
                 }
               ]
             }
@@ -637874,11 +637888,11 @@
         {
           "key": "lowvig",
           "title": "LowVig.ag",
-          "last_update": "2026-12-14T09:45:15Z",
+          "last_update": "2026-12-14T13:12:43Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "Cal Baptist Lancers",
@@ -637892,7 +637906,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "Cal Baptist Lancers",
@@ -637908,17 +637922,17 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "Over",
                   "price": -108,
-                  "point": 142.0
+                  "point": 142.5
                 },
                 {
                   "name": "Under",
                   "price": -108,
-                  "point": 142.0
+                  "point": 142.5
                 }
               ]
             }
@@ -637927,11 +637941,11 @@
         {
           "key": "betmgm",
           "title": "BetMGM",
-          "last_update": "2026-12-14T09:45:40Z",
+          "last_update": "2026-12-14T13:11:11Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Cal Baptist Lancers",
@@ -637945,7 +637959,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Cal Baptist Lancers",
@@ -637961,7 +637975,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -637980,11 +637994,11 @@
         {
           "key": "draftkings",
           "title": "DraftKings",
-          "last_update": "2026-12-14T09:45:51Z",
+          "last_update": "2026-12-14T13:12:49Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Cal Baptist Lancers",
@@ -637998,7 +638012,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Cal Baptist Lancers",
@@ -638014,7 +638028,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -638033,11 +638047,11 @@
         {
           "key": "fanduel",
           "title": "FanDuel",
-          "last_update": "2026-12-14T09:45:12Z",
+          "last_update": "2026-12-14T13:12:09Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Cal Baptist Lancers",
@@ -638051,7 +638065,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Cal Baptist Lancers",
@@ -638067,7 +638081,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -638086,11 +638100,11 @@
         {
           "key": "betrivers",
           "title": "BetRivers",
-          "last_update": "2026-12-14T09:45:26Z",
+          "last_update": "2026-12-14T13:12:34Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Cal Baptist Lancers",
@@ -638104,7 +638118,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Cal Baptist Lancers",
@@ -638120,16 +638134,16 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -113,
+                  "price": -110,
                   "point": 142.5
                 },
                 {
                   "name": "Under",
-                  "price": -110,
+                  "price": -113,
                   "point": 142.5
                 }
               ]
@@ -638139,11 +638153,11 @@
         {
           "key": "betus",
           "title": "BetUS",
-          "last_update": "2026-12-14T09:45:12Z",
+          "last_update": "2026-12-14T13:12:10Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:10Z",
               "outcomes": [
                 {
                   "name": "Cal Baptist Lancers",
@@ -638157,7 +638171,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:10Z",
               "outcomes": [
                 {
                   "name": "Cal Baptist Lancers",
@@ -638173,17 +638187,17 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:10Z",
               "outcomes": [
                 {
                   "name": "Over",
                   "price": -110,
-                  "point": 142.0
+                  "point": 142.5
                 },
                 {
                   "name": "Under",
                   "price": -110,
-                  "point": 142.0
+                  "point": 142.5
                 }
               ]
             }
@@ -638192,25 +638206,25 @@
         {
           "key": "mybookieag",
           "title": "MyBookie.ag",
-          "last_update": "2026-12-14T09:44:19Z",
+          "last_update": "2026-12-14T13:11:46Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:44:19Z",
+              "last_update": "2026-12-14T13:11:46Z",
               "outcomes": [
                 {
                   "name": "Cal Baptist Lancers",
-                  "price": 130
+                  "price": 129
                 },
                 {
                   "name": "UC Davis Aggies",
-                  "price": -160
+                  "price": -158
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:44:19Z",
+              "last_update": "2026-12-14T13:11:46Z",
               "outcomes": [
                 {
                   "name": "Cal Baptist Lancers",
@@ -638226,7 +638240,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:44:19Z",
+              "last_update": "2026-12-14T13:11:46Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -638245,11 +638259,11 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-14T09:42:24Z",
+          "last_update": "2026-12-14T13:09:56Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Cal Baptist Lancers",
@@ -638263,7 +638277,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Cal Baptist Lancers",
@@ -638279,7 +638293,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -638308,276 +638322,11 @@
         {
           "key": "betonlineag",
           "title": "BetOnline.ag",
-          "last_update": "2026-12-14T09:45:27Z",
+          "last_update": "2026-12-14T13:12:25Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:27Z",
-              "outcomes": [
-                {
-                  "name": "Denver Pioneers",
-                  "price": 114
-                },
-                {
-                  "name": "Utah Tech Trailblazers",
-                  "price": -134
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-12-14T09:45:27Z",
-              "outcomes": [
-                {
-                  "name": "Denver Pioneers",
-                  "price": -108,
-                  "point": 2.0
-                },
-                {
-                  "name": "Utah Tech Trailblazers",
-                  "price": -112,
-                  "point": -2.0
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-12-14T09:45:27Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 100,
-                  "point": 146.5
-                },
-                {
-                  "name": "Under",
-                  "price": -120,
-                  "point": 146.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "lowvig",
-          "title": "LowVig.ag",
-          "last_update": "2026-12-14T09:45:15Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-12-14T09:45:15Z",
-              "outcomes": [
-                {
-                  "name": "Denver Pioneers",
-                  "price": 114
-                },
-                {
-                  "name": "Utah Tech Trailblazers",
-                  "price": -134
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-12-14T09:45:15Z",
-              "outcomes": [
-                {
-                  "name": "Denver Pioneers",
-                  "price": -104,
-                  "point": 2.0
-                },
-                {
-                  "name": "Utah Tech Trailblazers",
-                  "price": -108,
-                  "point": -2.0
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-12-14T09:45:15Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 102,
-                  "point": 146.5
-                },
-                {
-                  "name": "Under",
-                  "price": -119,
-                  "point": 146.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betmgm",
-          "title": "BetMGM",
-          "last_update": "2026-12-14T09:45:40Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-12-14T09:45:40Z",
-              "outcomes": [
-                {
-                  "name": "Denver Pioneers",
-                  "price": 115
-                },
-                {
-                  "name": "Utah Tech Trailblazers",
-                  "price": -140
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-12-14T09:45:40Z",
-              "outcomes": [
-                {
-                  "name": "Denver Pioneers",
-                  "price": -115,
-                  "point": 2.5
-                },
-                {
-                  "name": "Utah Tech Trailblazers",
-                  "price": -105,
-                  "point": -2.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-12-14T09:45:40Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": -105,
-                  "point": 146.5
-                },
-                {
-                  "name": "Under",
-                  "price": -115,
-                  "point": 146.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "draftkings",
-          "title": "DraftKings",
-          "last_update": "2026-12-14T09:45:51Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-12-14T09:45:51Z",
-              "outcomes": [
-                {
-                  "name": "Denver Pioneers",
-                  "price": 113
-                },
-                {
-                  "name": "Utah Tech Trailblazers",
-                  "price": -136
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-12-14T09:45:51Z",
-              "outcomes": [
-                {
-                  "name": "Denver Pioneers",
-                  "price": -119,
-                  "point": 2.5
-                },
-                {
-                  "name": "Utah Tech Trailblazers",
-                  "price": -102,
-                  "point": -2.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-12-14T09:45:51Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": -106,
-                  "point": 146.5
-                },
-                {
-                  "name": "Under",
-                  "price": -114,
-                  "point": 146.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betrivers",
-          "title": "BetRivers",
-          "last_update": "2026-12-14T09:45:26Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-12-14T09:45:26Z",
-              "outcomes": [
-                {
-                  "name": "Denver Pioneers",
-                  "price": 123
-                },
-                {
-                  "name": "Utah Tech Trailblazers",
-                  "price": -152
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-12-14T09:45:26Z",
-              "outcomes": [
-                {
-                  "name": "Denver Pioneers",
-                  "price": -114,
-                  "point": 2.5
-                },
-                {
-                  "name": "Utah Tech Trailblazers",
-                  "price": -109,
-                  "point": -2.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-12-14T09:45:26Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": -113,
-                  "point": 146.5
-                },
-                {
-                  "name": "Under",
-                  "price": -110,
-                  "point": 146.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betus",
-          "title": "BetUS",
-          "last_update": "2026-12-14T09:45:12Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Denver Pioneers",
@@ -638591,46 +638340,99 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Denver Pioneers",
-                  "price": -110,
+                  "price": -112,
                   "point": 2.0
                 },
                 {
                   "name": "Utah Tech Trailblazers",
-                  "price": -110,
+                  "price": -108,
                   "point": -2.0
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 100,
-                  "point": 146.5
+                  "price": -110,
+                  "point": 145.5
                 },
                 {
                   "name": "Under",
-                  "price": -120,
-                  "point": 146.5
+                  "price": -110,
+                  "point": 145.5
                 }
               ]
             }
           ]
         },
         {
-          "key": "mybookieag",
-          "title": "MyBookie.ag",
-          "last_update": "2026-12-14T09:44:19Z",
+          "key": "lowvig",
+          "title": "LowVig.ag",
+          "last_update": "2026-12-14T13:12:43Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:44:19Z",
+              "last_update": "2026-12-14T13:12:43Z",
+              "outcomes": [
+                {
+                  "name": "Denver Pioneers",
+                  "price": 115
+                },
+                {
+                  "name": "Utah Tech Trailblazers",
+                  "price": -135
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-14T13:12:43Z",
+              "outcomes": [
+                {
+                  "name": "Denver Pioneers",
+                  "price": -108,
+                  "point": 2.0
+                },
+                {
+                  "name": "Utah Tech Trailblazers",
+                  "price": -104,
+                  "point": -2.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-14T13:12:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -108,
+                  "point": 145.5
+                },
+                {
+                  "name": "Under",
+                  "price": -108,
+                  "point": 145.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betmgm",
+          "title": "BetMGM",
+          "last_update": "2026-12-14T13:11:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Denver Pioneers",
@@ -638644,99 +638446,152 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:44:19Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Denver Pioneers",
-                  "price": -110,
-                  "point": 2.0
-                },
-                {
-                  "name": "Utah Tech Trailblazers",
-                  "price": -110,
-                  "point": -2.0
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-12-14T09:44:19Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": -110,
-                  "point": 146.5
-                },
-                {
-                  "name": "Under",
-                  "price": -110,
-                  "point": 146.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "fanduel",
-          "title": "FanDuel",
-          "last_update": "2026-12-14T09:45:12Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-12-14T09:45:12Z",
-              "outcomes": [
-                {
-                  "name": "Denver Pioneers",
-                  "price": 112
-                },
-                {
-                  "name": "Utah Tech Trailblazers",
-                  "price": -134
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-12-14T09:45:12Z",
-              "outcomes": [
-                {
-                  "name": "Denver Pioneers",
-                  "price": -114,
+                  "price": -118,
                   "point": 2.5
                 },
                 {
                   "name": "Utah Tech Trailblazers",
-                  "price": -106,
+                  "price": -102,
                   "point": -2.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -105,
-                  "point": 146.5
+                  "price": -115,
+                  "point": 145.5
                 },
                 {
                   "name": "Under",
-                  "price": -115,
-                  "point": 146.5
+                  "price": -105,
+                  "point": 145.5
                 }
               ]
             }
           ]
         },
         {
-          "key": "bovada",
-          "title": "Bovada",
-          "last_update": "2026-12-14T09:42:24Z",
+          "key": "draftkings",
+          "title": "DraftKings",
+          "last_update": "2026-12-14T13:12:49Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:12:49Z",
+              "outcomes": [
+                {
+                  "name": "Denver Pioneers",
+                  "price": 117
+                },
+                {
+                  "name": "Utah Tech Trailblazers",
+                  "price": -141
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-14T13:12:49Z",
+              "outcomes": [
+                {
+                  "name": "Denver Pioneers",
+                  "price": -104,
+                  "point": 1.5
+                },
+                {
+                  "name": "Utah Tech Trailblazers",
+                  "price": -117,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-14T13:12:49Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -113,
+                  "point": 145.5
+                },
+                {
+                  "name": "Under",
+                  "price": -107,
+                  "point": 145.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betrivers",
+          "title": "BetRivers",
+          "last_update": "2026-12-14T13:12:34Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T13:12:34Z",
+              "outcomes": [
+                {
+                  "name": "Denver Pioneers",
+                  "price": 105
+                },
+                {
+                  "name": "Utah Tech Trailblazers",
+                  "price": -129
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-14T13:12:34Z",
+              "outcomes": [
+                {
+                  "name": "Denver Pioneers",
+                  "price": -113,
+                  "point": 1.5
+                },
+                {
+                  "name": "Utah Tech Trailblazers",
+                  "price": -110,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-14T13:12:34Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -112,
+                  "point": 145.5
+                },
+                {
+                  "name": "Under",
+                  "price": -110,
+                  "point": 145.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betus",
+          "title": "BetUS",
+          "last_update": "2026-12-14T13:12:10Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T13:12:10Z",
               "outcomes": [
                 {
                   "name": "Denver Pioneers",
@@ -638750,7 +638605,166 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:12:10Z",
+              "outcomes": [
+                {
+                  "name": "Denver Pioneers",
+                  "price": -110,
+                  "point": 2.0
+                },
+                {
+                  "name": "Utah Tech Trailblazers",
+                  "price": -110,
+                  "point": -2.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-14T13:12:10Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -110,
+                  "point": 145.5
+                },
+                {
+                  "name": "Under",
+                  "price": -110,
+                  "point": 145.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "mybookieag",
+          "title": "MyBookie.ag",
+          "last_update": "2026-12-14T13:11:46Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T13:11:46Z",
+              "outcomes": [
+                {
+                  "name": "Denver Pioneers",
+                  "price": 113
+                },
+                {
+                  "name": "Utah Tech Trailblazers",
+                  "price": -139
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-14T13:11:46Z",
+              "outcomes": [
+                {
+                  "name": "Denver Pioneers",
+                  "price": -110,
+                  "point": 2.0
+                },
+                {
+                  "name": "Utah Tech Trailblazers",
+                  "price": -110,
+                  "point": -2.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-14T13:11:46Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -110,
+                  "point": 146.0
+                },
+                {
+                  "name": "Under",
+                  "price": -110,
+                  "point": 146.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "last_update": "2026-12-14T13:12:09Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T13:12:09Z",
+              "outcomes": [
+                {
+                  "name": "Denver Pioneers",
+                  "price": 100
+                },
+                {
+                  "name": "Utah Tech Trailblazers",
+                  "price": -120
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-14T13:12:09Z",
+              "outcomes": [
+                {
+                  "name": "Denver Pioneers",
+                  "price": -108,
+                  "point": 1.5
+                },
+                {
+                  "name": "Utah Tech Trailblazers",
+                  "price": -112,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-14T13:12:09Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -110,
+                  "point": 145.5
+                },
+                {
+                  "name": "Under",
+                  "price": -110,
+                  "point": 145.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "last_update": "2026-12-14T13:09:56Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T13:09:56Z",
+              "outcomes": [
+                {
+                  "name": "Denver Pioneers",
+                  "price": 115
+                },
+                {
+                  "name": "Utah Tech Trailblazers",
+                  "price": -135
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Denver Pioneers",
@@ -638766,7 +638780,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -638795,41 +638809,41 @@
         {
           "key": "betonlineag",
           "title": "BetOnline.ag",
-          "last_update": "2026-12-14T09:45:27Z",
+          "last_update": "2026-12-14T13:12:25Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "McNeese Cowboys",
-                  "price": 157
+                  "price": 161
                 },
                 {
                   "name": "Santa Clara Broncos",
-                  "price": -180
+                  "price": -185
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "McNeese Cowboys",
                   "price": -112,
-                  "point": 4.0
+                  "point": 4.5
                 },
                 {
                   "name": "Santa Clara Broncos",
                   "price": -108,
-                  "point": -4.0
+                  "point": -4.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -638848,41 +638862,41 @@
         {
           "key": "lowvig",
           "title": "LowVig.ag",
-          "last_update": "2026-12-14T09:45:15Z",
+          "last_update": "2026-12-14T13:12:43Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "McNeese Cowboys",
-                  "price": 157
+                  "price": 161
                 },
                 {
                   "name": "Santa Clara Broncos",
-                  "price": -180
+                  "price": -185
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "McNeese Cowboys",
                   "price": -108,
-                  "point": 4.0
+                  "point": 4.5
                 },
                 {
                   "name": "Santa Clara Broncos",
                   "price": -104,
-                  "point": -4.0
+                  "point": -4.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -638901,11 +638915,11 @@
         {
           "key": "betmgm",
           "title": "BetMGM",
-          "last_update": "2026-12-14T09:45:40Z",
+          "last_update": "2026-12-14T13:11:11Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "McNeese Cowboys",
@@ -638919,23 +638933,23 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "McNeese Cowboys",
-                  "price": -115,
+                  "price": -110,
                   "point": 4.5
                 },
                 {
                   "name": "Santa Clara Broncos",
-                  "price": -105,
+                  "price": -110,
                   "point": -4.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -638954,11 +638968,11 @@
         {
           "key": "draftkings",
           "title": "DraftKings",
-          "last_update": "2026-12-14T09:45:51Z",
+          "last_update": "2026-12-14T13:12:49Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "McNeese Cowboys",
@@ -638972,7 +638986,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "McNeese Cowboys",
@@ -638988,16 +639002,16 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -110,
+                  "price": -106,
                   "point": 153.5
                 },
                 {
                   "name": "Under",
-                  "price": -110,
+                  "price": -114,
                   "point": 153.5
                 }
               ]
@@ -639007,25 +639021,25 @@
         {
           "key": "fanduel",
           "title": "FanDuel",
-          "last_update": "2026-12-14T09:45:12Z",
+          "last_update": "2026-12-14T13:12:09Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "McNeese Cowboys",
-                  "price": 150
+                  "price": 158
                 },
                 {
                   "name": "Santa Clara Broncos",
-                  "price": -182
+                  "price": -188
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "McNeese Cowboys",
@@ -639041,7 +639055,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -639060,11 +639074,11 @@
         {
           "key": "betrivers",
           "title": "BetRivers",
-          "last_update": "2026-12-14T09:45:26Z",
+          "last_update": "2026-12-14T13:12:34Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "McNeese Cowboys",
@@ -639078,23 +639092,23 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "McNeese Cowboys",
-                  "price": -117,
+                  "price": -115,
                   "point": 4.5
                 },
                 {
                   "name": "Santa Clara Broncos",
-                  "price": -107,
+                  "price": -108,
                   "point": -4.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -639113,11 +639127,11 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-14T09:42:24Z",
+          "last_update": "2026-12-14T13:09:56Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "McNeese Cowboys",
@@ -639131,7 +639145,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "McNeese Cowboys",
@@ -639147,16 +639161,16 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -110,
+                  "price": -105,
                   "point": 153.5
                 },
                 {
                   "name": "Under",
-                  "price": -110,
+                  "price": -115,
                   "point": 153.5
                 }
               ]
@@ -639176,11 +639190,11 @@
         {
           "key": "betonlineag",
           "title": "BetOnline.ag",
-          "last_update": "2026-12-14T09:45:27Z",
+          "last_update": "2026-12-14T13:12:25Z",
           "markets": [
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
@@ -639196,7 +639210,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -639215,11 +639229,11 @@
         {
           "key": "lowvig",
           "title": "LowVig.ag",
-          "last_update": "2026-12-14T09:45:15Z",
+          "last_update": "2026-12-14T13:12:43Z",
           "markets": [
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
@@ -639235,7 +639249,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -639254,11 +639268,11 @@
         {
           "key": "betmgm",
           "title": "BetMGM",
-          "last_update": "2026-12-14T09:45:40Z",
+          "last_update": "2026-12-14T13:11:11Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
@@ -639272,7 +639286,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
@@ -639288,16 +639302,16 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -105,
+                  "price": -110,
                   "point": 154.5
                 },
                 {
                   "name": "Under",
-                  "price": -115,
+                  "price": -110,
                   "point": 154.5
                 }
               ]
@@ -639307,11 +639321,11 @@
         {
           "key": "draftkings",
           "title": "DraftKings",
-          "last_update": "2026-12-14T09:45:51Z",
+          "last_update": "2026-12-14T13:12:49Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
@@ -639325,7 +639339,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
@@ -639341,16 +639355,16 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -110,
+                  "price": -115,
                   "point": 154.5
                 },
                 {
                   "name": "Under",
-                  "price": -110,
+                  "price": -105,
                   "point": 154.5
                 }
               ]
@@ -639360,51 +639374,51 @@
         {
           "key": "fanduel",
           "title": "FanDuel",
-          "last_update": "2026-12-14T09:45:12Z",
+          "last_update": "2026-12-14T13:12:09Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
-                  "price": -106
+                  "price": -108
                 },
                 {
                   "name": "Oregon St Beavers",
-                  "price": -113
+                  "price": -110
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
-                  "price": -104,
-                  "point": 0.5
+                  "price": -122,
+                  "point": 1.5
                 },
                 {
                   "name": "Oregon St Beavers",
-                  "price": -118,
-                  "point": -0.5
+                  "price": 100,
+                  "point": -1.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -106,
-                  "point": 154.5
+                  "price": -110,
+                  "point": 156.5
                 },
                 {
                   "name": "Under",
-                  "price": -114,
-                  "point": 154.5
+                  "price": -110,
+                  "point": 156.5
                 }
               ]
             }
@@ -639413,11 +639427,11 @@
         {
           "key": "betrivers",
           "title": "BetRivers",
-          "last_update": "2026-12-14T09:45:26Z",
+          "last_update": "2026-12-14T13:12:34Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
@@ -639431,7 +639445,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
@@ -639447,17 +639461,17 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Over",
                   "price": -110,
-                  "point": 154.5
+                  "point": 155.5
                 },
                 {
                   "name": "Under",
                   "price": -113,
-                  "point": 154.5
+                  "point": 155.5
                 }
               ]
             }
@@ -639466,37 +639480,37 @@
         {
           "key": "betus",
           "title": "BetUS",
-          "last_update": "2026-12-14T09:45:12Z",
+          "last_update": "2026-12-14T13:12:10Z",
           "markets": [
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:10Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
-                  "price": -105,
+                  "price": -110,
                   "point": 0.0
                 },
                 {
                   "name": "Oregon St Beavers",
-                  "price": -115,
+                  "price": -110,
                   "point": 0.0
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:10Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -115,
-                  "point": 154.0
+                  "price": -110,
+                  "point": 154.5
                 },
                 {
                   "name": "Under",
-                  "price": -105,
-                  "point": 154.0
+                  "price": -110,
+                  "point": 154.5
                 }
               ]
             }
@@ -639505,11 +639519,11 @@
         {
           "key": "mybookieag",
           "title": "MyBookie.ag",
-          "last_update": "2026-12-14T09:44:19Z",
+          "last_update": "2026-12-14T13:11:46Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:44:19Z",
+              "last_update": "2026-12-14T13:11:46Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
@@ -639523,7 +639537,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:44:19Z",
+              "last_update": "2026-12-14T13:11:46Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
@@ -639539,7 +639553,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:44:19Z",
+              "last_update": "2026-12-14T13:11:46Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -639558,11 +639572,11 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-14T09:42:24Z",
+          "last_update": "2026-12-14T13:09:56Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
@@ -639576,7 +639590,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
@@ -639592,7 +639606,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -639621,11 +639635,11 @@
         {
           "key": "betonlineag",
           "title": "BetOnline.ag",
-          "last_update": "2026-12-14T09:45:27Z",
+          "last_update": "2026-12-14T13:12:25Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "N Colorado Bears",
@@ -639639,23 +639653,23 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "N Colorado Bears",
-                  "price": -110,
+                  "price": -112,
                   "point": 22.0
                 },
                 {
                   "name": "Stanford Cardinal",
-                  "price": -110,
+                  "price": -108,
                   "point": -22.0
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:27Z",
+              "last_update": "2026-12-14T13:12:25Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -639674,11 +639688,11 @@
         {
           "key": "lowvig",
           "title": "LowVig.ag",
-          "last_update": "2026-12-14T09:45:15Z",
+          "last_update": "2026-12-14T13:12:43Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "N Colorado Bears",
@@ -639692,23 +639706,23 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "N Colorado Bears",
-                  "price": -106,
+                  "price": -108,
                   "point": 22.0
                 },
                 {
                   "name": "Stanford Cardinal",
-                  "price": -106,
+                  "price": -104,
                   "point": -22.0
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:15Z",
+              "last_update": "2026-12-14T13:12:43Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -639727,15 +639741,15 @@
         {
           "key": "betmgm",
           "title": "BetMGM",
-          "last_update": "2026-12-14T09:45:40Z",
+          "last_update": "2026-12-14T13:11:11Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "N Colorado Bears",
-                  "price": 1800
+                  "price": 1750
                 },
                 {
                   "name": "Stanford Cardinal",
@@ -639745,7 +639759,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "N Colorado Bears",
@@ -639761,7 +639775,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:40Z",
+              "last_update": "2026-12-14T13:11:11Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -639780,11 +639794,11 @@
         {
           "key": "draftkings",
           "title": "DraftKings",
-          "last_update": "2026-12-14T09:45:51Z",
+          "last_update": "2026-12-14T13:12:49Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "N Colorado Bears",
@@ -639798,7 +639812,7 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "N Colorado Bears",
@@ -639814,7 +639828,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:51Z",
+              "last_update": "2026-12-14T13:12:49Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -639823,7 +639837,7 @@
                 },
                 {
                   "name": "Under",
-                  "price": -111,
+                  "price": -112,
                   "point": 140.5
                 }
               ]
@@ -639833,11 +639847,11 @@
         {
           "key": "fanduel",
           "title": "FanDuel",
-          "last_update": "2026-12-14T09:45:12Z",
+          "last_update": "2026-12-14T13:12:09Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "N Colorado Bears",
@@ -639845,13 +639859,13 @@
                 },
                 {
                   "name": "Stanford Cardinal",
-                  "price": -8000
+                  "price": -7000
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "N Colorado Bears",
@@ -639867,7 +639881,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:09Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -639886,11 +639900,11 @@
         {
           "key": "betus",
           "title": "BetUS",
-          "last_update": "2026-12-14T09:45:12Z",
+          "last_update": "2026-12-14T13:12:10Z",
           "markets": [
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:10Z",
               "outcomes": [
                 {
                   "name": "N Colorado Bears",
@@ -639906,7 +639920,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:12Z",
+              "last_update": "2026-12-14T13:12:10Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -639925,11 +639939,11 @@
         {
           "key": "betrivers",
           "title": "BetRivers",
-          "last_update": "2026-12-14T09:45:26Z",
+          "last_update": "2026-12-14T13:12:34Z",
           "markets": [
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "N Colorado Bears",
@@ -639945,7 +639959,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:45:26Z",
+              "last_update": "2026-12-14T13:12:34Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -639964,11 +639978,11 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-14T09:42:24Z",
+          "last_update": "2026-12-14T13:09:56Z",
           "markets": [
             {
               "key": "spreads",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "N Colorado Bears",
@@ -639984,7 +639998,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-12-14T09:42:24Z",
+              "last_update": "2026-12-14T13:09:56Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -640003,6 +640017,6 @@
       ]
     }
   ],
-  "remaining": "377",
-  "fetched_at": "2026-12-14T09:46:08.721092+00:00"
+  "remaining": "374",
+  "fetched_at": "2026-12-14T13:13:02.666788+00:00"
 }
