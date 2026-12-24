@@ -758232,164 +758232,58 @@
       "id": "3eb19fa8502a3b23ef67e3c16973e0d2",
       "sport_key": "basketball_ncaab",
       "sport_title": "NCAAB",
-      "commence_time": "2026-12-24T01:00:00Z",
+      "commence_time": "2026-12-24T01:02:07Z",
       "home_team": "Arizona St Sun Devils",
       "away_team": "Idaho Vandals",
       "bookmakers": [
         {
-          "key": "betonlineag",
-          "title": "BetOnline.ag",
-          "last_update": "2026-12-23T21:10:39Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-12-23T21:10:39Z",
-              "outcomes": [
-                {
-                  "name": "Arizona St Sun Devils",
-                  "price": -10000
-                },
-                {
-                  "name": "Idaho Vandals",
-                  "price": 1787
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-12-23T21:10:39Z",
-              "outcomes": [
-                {
-                  "name": "Arizona St Sun Devils",
-                  "price": -110,
-                  "point": -21.5
-                },
-                {
-                  "name": "Idaho Vandals",
-                  "price": -110,
-                  "point": 21.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-12-23T21:10:39Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": -110,
-                  "point": 145.0
-                },
-                {
-                  "name": "Under",
-                  "price": -110,
-                  "point": 145.0
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "lowvig",
-          "title": "LowVig.ag",
-          "last_update": "2026-12-23T21:09:50Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-12-23T21:09:50Z",
-              "outcomes": [
-                {
-                  "name": "Arizona St Sun Devils",
-                  "price": -10000
-                },
-                {
-                  "name": "Idaho Vandals",
-                  "price": 1787
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-12-23T21:09:50Z",
-              "outcomes": [
-                {
-                  "name": "Arizona St Sun Devils",
-                  "price": -106,
-                  "point": -21.5
-                },
-                {
-                  "name": "Idaho Vandals",
-                  "price": -106,
-                  "point": 21.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-12-23T21:09:50Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": -108,
-                  "point": 145.0
-                },
-                {
-                  "name": "Under",
-                  "price": -108,
-                  "point": 145.0
-                }
-              ]
-            }
-          ]
-        },
-        {
           "key": "fanduel",
           "title": "FanDuel",
-          "last_update": "2026-12-23T21:10:33Z",
+          "last_update": "2026-12-24T02:05:12Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-23T21:10:33Z",
+              "last_update": "2026-12-24T02:05:12Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
-                  "price": -7000
+                  "price": -1400
                 },
                 {
                   "name": "Idaho Vandals",
-                  "price": 2000
+                  "price": 700
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-23T21:10:33Z",
+              "last_update": "2026-12-24T02:05:12Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
-                  "price": -112,
-                  "point": -21.5
+                  "price": -122,
+                  "point": -10.5
                 },
                 {
                   "name": "Idaho Vandals",
                   "price": -108,
-                  "point": 21.5
+                  "point": 10.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-23T21:10:33Z",
+              "last_update": "2026-12-24T02:05:12Z",
               "outcomes": [
                 {
                   "name": "Over",
                   "price": -110,
-                  "point": 145.5
+                  "point": 128.5
                 },
                 {
                   "name": "Under",
-                  "price": -110,
-                  "point": 145.5
+                  "price": -120,
+                  "point": 128.5
                 }
               ]
             }
@@ -758398,51 +758292,51 @@
         {
           "key": "draftkings",
           "title": "DraftKings",
-          "last_update": "2026-12-23T21:10:09Z",
+          "last_update": "2026-12-24T02:05:40Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-23T21:10:09Z",
+              "last_update": "2026-12-24T02:05:40Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
-                  "price": -4500
+                  "price": -1150
                 },
                 {
                   "name": "Idaho Vandals",
-                  "price": 2000
+                  "price": 650
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-23T21:10:09Z",
+              "last_update": "2026-12-24T02:05:40Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
-                  "price": -108,
-                  "point": -21.5
+                  "price": -110,
+                  "point": -10.5
                 },
                 {
                   "name": "Idaho Vandals",
-                  "price": -112,
-                  "point": 21.5
+                  "price": -120,
+                  "point": 10.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-23T21:10:09Z",
+              "last_update": "2026-12-24T02:05:40Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -108,
-                  "point": 145.5
+                  "price": -120,
+                  "point": 127.5
                 },
                 {
                   "name": "Under",
-                  "price": -112,
-                  "point": 145.5
+                  "price": -110,
+                  "point": 127.5
                 }
               ]
             }
@@ -758451,37 +758345,51 @@
         {
           "key": "betrivers",
           "title": "BetRivers",
-          "last_update": "2026-12-23T21:10:32Z",
+          "last_update": "2026-12-24T02:05:11Z",
           "markets": [
             {
-              "key": "spreads",
-              "last_update": "2026-12-23T21:10:32Z",
+              "key": "h2h",
+              "last_update": "2026-12-24T02:05:11Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
-                  "price": -110,
-                  "point": -21.5
+                  "price": -2500
                 },
                 {
                   "name": "Idaho Vandals",
-                  "price": -113,
-                  "point": 21.5
+                  "price": 600
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-24T02:05:11Z",
+              "outcomes": [
+                {
+                  "name": "Arizona St Sun Devils",
+                  "price": -117,
+                  "point": -11.5
+                },
+                {
+                  "name": "Idaho Vandals",
+                  "price": -124,
+                  "point": 11.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-23T21:10:32Z",
+              "last_update": "2026-12-24T02:05:11Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -108,
-                  "point": 145.5
+                  "price": -114,
+                  "point": 128.5
                 },
                 {
                   "name": "Under",
-                  "price": -115,
-                  "point": 145.5
+                  "price": -130,
+                  "point": 128.5
                 }
               ]
             }
@@ -758490,90 +758398,51 @@
         {
           "key": "betmgm",
           "title": "BetMGM",
-          "last_update": "2026-12-23T21:08:40Z",
+          "last_update": "2026-12-24T02:04:37Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-23T21:08:40Z",
+              "last_update": "2026-12-24T02:04:37Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
-                  "price": -10000
+                  "price": -1100
                 },
                 {
                   "name": "Idaho Vandals",
-                  "price": 1700
+                  "price": 625
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-23T21:08:40Z",
+              "last_update": "2026-12-24T02:04:37Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
-                  "price": -110,
-                  "point": -21.5
+                  "price": -118,
+                  "point": -10.5
                 },
                 {
                   "name": "Idaho Vandals",
                   "price": -110,
-                  "point": 21.5
+                  "point": 10.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-23T21:08:40Z",
+              "last_update": "2026-12-24T02:04:37Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -105,
-                  "point": 145.5
-                },
-                {
-                  "name": "Under",
-                  "price": -115,
-                  "point": 145.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betus",
-          "title": "BetUS",
-          "last_update": "2026-12-23T21:10:03Z",
-          "markets": [
-            {
-              "key": "spreads",
-              "last_update": "2026-12-23T21:10:03Z",
-              "outcomes": [
-                {
-                  "name": "Arizona St Sun Devils",
-                  "price": -110,
-                  "point": -21.5
-                },
-                {
-                  "name": "Idaho Vandals",
-                  "price": -110,
-                  "point": 21.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-12-23T21:10:03Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": -110,
-                  "point": 145.0
+                  "price": -118,
+                  "point": 127.5
                 },
                 {
                   "name": "Under",
                   "price": -110,
-                  "point": 145.0
+                  "point": 127.5
                 }
               ]
             }
@@ -758582,37 +758451,104 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-23T21:10:22Z",
+          "last_update": "2026-12-24T02:05:23Z",
           "markets": [
             {
-              "key": "spreads",
-              "last_update": "2026-12-23T21:10:22Z",
+              "key": "h2h",
+              "last_update": "2026-12-24T02:05:23Z",
               "outcomes": [
                 {
                   "name": "Arizona St Sun Devils",
-                  "price": -105,
-                  "point": -21.5
+                  "price": -1200
+                },
+                {
+                  "name": "Idaho Vandals",
+                  "price": 650
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-24T02:05:23Z",
+              "outcomes": [
+                {
+                  "name": "Arizona St Sun Devils",
+                  "price": -115,
+                  "point": -11.0
                 },
                 {
                   "name": "Idaho Vandals",
                   "price": -115,
-                  "point": 21.5
+                  "point": 11.0
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-23T21:10:22Z",
+              "last_update": "2026-12-24T02:05:23Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -110,
-                  "point": 145.0
+                  "price": -115,
+                  "point": 127.5
                 },
                 {
                   "name": "Under",
-                  "price": -110,
-                  "point": 145.0
+                  "price": -115,
+                  "point": 127.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "mybookieag",
+          "title": "MyBookie.ag",
+          "last_update": "2026-12-24T02:05:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-24T02:05:18Z",
+              "outcomes": [
+                {
+                  "name": "Arizona St Sun Devils",
+                  "price": -1429
+                },
+                {
+                  "name": "Idaho Vandals",
+                  "price": 675
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-24T02:05:18Z",
+              "outcomes": [
+                {
+                  "name": "Arizona St Sun Devils",
+                  "price": -118,
+                  "point": -10.5
+                },
+                {
+                  "name": "Idaho Vandals",
+                  "price": -111,
+                  "point": 10.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-24T02:05:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -118,
+                  "point": 127.5
+                },
+                {
+                  "name": "Under",
+                  "price": -111,
+                  "point": 127.5
                 }
               ]
             }
@@ -758631,157 +758567,51 @@
         {
           "key": "fanduel",
           "title": "FanDuel",
-          "last_update": "2026-12-23T21:10:33Z",
+          "last_update": "2026-12-24T02:05:12Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-23T21:10:33Z",
+              "last_update": "2026-12-24T02:05:12Z",
               "outcomes": [
                 {
                   "name": "Seton Hall Pirates",
-                  "price": 260
+                  "price": 1300
                 },
                 {
                   "name": "St. John's Red Storm",
-                  "price": -320
+                  "price": -7000
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-23T21:10:33Z",
+              "last_update": "2026-12-24T02:05:12Z",
               "outcomes": [
                 {
                   "name": "Seton Hall Pirates",
-                  "price": -110,
-                  "point": 7.5
-                },
-                {
-                  "name": "St. John's Red Storm",
-                  "price": -110,
-                  "point": -7.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-12-23T21:10:33Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": -115,
-                  "point": 140.5
-                },
-                {
-                  "name": "Under",
-                  "price": -105,
-                  "point": 140.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "lowvig",
-          "title": "LowVig.ag",
-          "last_update": "2026-12-23T21:09:50Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-12-23T21:09:50Z",
-              "outcomes": [
-                {
-                  "name": "Seton Hall Pirates",
-                  "price": 289
-                },
-                {
-                  "name": "St. John's Red Storm",
-                  "price": -360
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-12-23T21:09:50Z",
-              "outcomes": [
-                {
-                  "name": "Seton Hall Pirates",
-                  "price": -106,
-                  "point": 8.0
+                  "price": -125,
+                  "point": 16.5
                 },
                 {
                   "name": "St. John's Red Storm",
                   "price": -106,
-                  "point": -8.0
+                  "point": -16.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-23T21:09:50Z",
+              "last_update": "2026-12-24T02:05:12Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -113,
-                  "point": 140.5
+                  "price": -120,
+                  "point": 153.5
                 },
                 {
                   "name": "Under",
-                  "price": -103,
-                  "point": 140.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betonlineag",
-          "title": "BetOnline.ag",
-          "last_update": "2026-12-23T21:10:39Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-12-23T21:10:39Z",
-              "outcomes": [
-                {
-                  "name": "Seton Hall Pirates",
-                  "price": 289
-                },
-                {
-                  "name": "St. John's Red Storm",
-                  "price": -360
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-12-23T21:10:39Z",
-              "outcomes": [
-                {
-                  "name": "Seton Hall Pirates",
                   "price": -110,
-                  "point": 8.0
-                },
-                {
-                  "name": "St. John's Red Storm",
-                  "price": -110,
-                  "point": -8.0
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-12-23T21:10:39Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": -115,
-                  "point": 140.5
-                },
-                {
-                  "name": "Under",
-                  "price": -105,
-                  "point": 140.5
+                  "point": 153.5
                 }
               ]
             }
@@ -758790,51 +758620,51 @@
         {
           "key": "draftkings",
           "title": "DraftKings",
-          "last_update": "2026-12-23T21:10:09Z",
+          "last_update": "2026-12-24T02:05:40Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-23T21:10:09Z",
+              "last_update": "2026-12-24T02:05:40Z",
               "outcomes": [
                 {
                   "name": "Seton Hall Pirates",
-                  "price": 278
+                  "price": 2200
                 },
                 {
                   "name": "St. John's Red Storm",
-                  "price": -349
+                  "price": -7600
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-23T21:10:09Z",
+              "last_update": "2026-12-24T02:05:40Z",
               "outcomes": [
                 {
                   "name": "Seton Hall Pirates",
-                  "price": -103,
-                  "point": 7.5
+                  "price": -119,
+                  "point": 17.5
                 },
                 {
                   "name": "St. John's Red Storm",
-                  "price": -117,
-                  "point": -7.5
+                  "price": -109,
+                  "point": -17.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-23T21:10:09Z",
+              "last_update": "2026-12-24T02:05:40Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -108,
-                  "point": 140.5
+                  "price": -120,
+                  "point": 152.5
                 },
                 {
                   "name": "Under",
-                  "price": -112,
-                  "point": 140.5
+                  "price": -108,
+                  "point": 152.5
                 }
               ]
             }
@@ -758843,51 +758673,37 @@
         {
           "key": "betrivers",
           "title": "BetRivers",
-          "last_update": "2026-12-23T21:10:32Z",
+          "last_update": "2026-12-24T02:05:11Z",
           "markets": [
             {
-              "key": "h2h",
-              "last_update": "2026-12-23T21:10:32Z",
-              "outcomes": [
-                {
-                  "name": "Seton Hall Pirates",
-                  "price": 265
-                },
-                {
-                  "name": "St. John's Red Storm",
-                  "price": -345
-                }
-              ]
-            },
-            {
               "key": "spreads",
-              "last_update": "2026-12-23T21:10:32Z",
+              "last_update": "2026-12-24T02:05:11Z",
               "outcomes": [
                 {
                   "name": "Seton Hall Pirates",
-                  "price": -121,
-                  "point": 8.5
+                  "price": -124,
+                  "point": 16.5
                 },
                 {
                   "name": "St. John's Red Storm",
-                  "price": -104,
-                  "point": -8.5
+                  "price": -114,
+                  "point": -16.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-23T21:10:32Z",
+              "last_update": "2026-12-24T02:05:11Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -109,
-                  "point": 141.5
+                  "price": -117,
+                  "point": 154.5
                 },
                 {
                   "name": "Under",
-                  "price": -113,
-                  "point": 141.5
+                  "price": -125,
+                  "point": 154.5
                 }
               ]
             }
@@ -758896,88 +758712,35 @@
         {
           "key": "betmgm",
           "title": "BetMGM",
-          "last_update": "2026-12-23T21:08:40Z",
+          "last_update": "2026-12-24T02:04:37Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-23T21:08:40Z",
+              "last_update": "2026-12-24T02:04:37Z",
               "outcomes": [
                 {
                   "name": "Seton Hall Pirates",
-                  "price": 275
+                  "price": 1400
                 },
                 {
                   "name": "St. John's Red Storm",
-                  "price": -350
+                  "price": -10000
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-23T21:08:40Z",
+              "last_update": "2026-12-24T02:04:37Z",
               "outcomes": [
                 {
                   "name": "Over",
+                  "price": -110,
+                  "point": 153.5
+                },
+                {
+                  "name": "Under",
                   "price": -115,
-                  "point": 140.5
-                },
-                {
-                  "name": "Under",
-                  "price": -105,
-                  "point": 140.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betus",
-          "title": "BetUS",
-          "last_update": "2026-12-23T21:10:03Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-12-23T21:10:03Z",
-              "outcomes": [
-                {
-                  "name": "Seton Hall Pirates",
-                  "price": 260
-                },
-                {
-                  "name": "St. John's Red Storm",
-                  "price": -320
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-12-23T21:10:03Z",
-              "outcomes": [
-                {
-                  "name": "Seton Hall Pirates",
-                  "price": -110,
-                  "point": 8.0
-                },
-                {
-                  "name": "St. John's Red Storm",
-                  "price": -110,
-                  "point": -8.0
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-12-23T21:10:03Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": -110,
-                  "point": 140.5
-                },
-                {
-                  "name": "Under",
-                  "price": -110,
-                  "point": 140.5
+                  "point": 153.5
                 }
               ]
             }
@@ -758986,51 +758749,51 @@
         {
           "key": "bovada",
           "title": "Bovada",
-          "last_update": "2026-12-23T21:10:22Z",
+          "last_update": "2026-12-24T02:05:23Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-23T21:10:22Z",
+              "last_update": "2026-12-24T02:05:23Z",
               "outcomes": [
                 {
                   "name": "Seton Hall Pirates",
-                  "price": 290
+                  "price": 1000
                 },
                 {
                   "name": "St. John's Red Storm",
-                  "price": -380
+                  "price": -2500
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-23T21:10:22Z",
+              "last_update": "2026-12-24T02:05:23Z",
               "outcomes": [
                 {
                   "name": "Seton Hall Pirates",
-                  "price": -110,
-                  "point": 8.0
+                  "price": -120,
+                  "point": 16.5
                 },
                 {
                   "name": "St. John's Red Storm",
                   "price": -110,
-                  "point": -8.0
+                  "point": -16.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-23T21:10:22Z",
+              "last_update": "2026-12-24T02:05:23Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -110,
-                  "point": 141.0
+                  "price": -115,
+                  "point": 154.0
                 },
                 {
                   "name": "Under",
-                  "price": -110,
-                  "point": 141.0
+                  "price": -115,
+                  "point": 154.0
                 }
               ]
             }
@@ -759039,51 +758802,51 @@
         {
           "key": "mybookieag",
           "title": "MyBookie.ag",
-          "last_update": "2026-12-23T21:09:07Z",
+          "last_update": "2026-12-24T02:05:18Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-12-23T21:09:07Z",
+              "last_update": "2026-12-24T02:05:18Z",
               "outcomes": [
                 {
                   "name": "Seton Hall Pirates",
-                  "price": 270
+                  "price": 1100
                 },
                 {
                   "name": "St. John's Red Storm",
-                  "price": -360
+                  "price": -5000
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-12-23T21:09:07Z",
+              "last_update": "2026-12-24T02:05:18Z",
               "outcomes": [
                 {
                   "name": "Seton Hall Pirates",
-                  "price": -110,
-                  "point": 7.5
+                  "price": -118,
+                  "point": 16.5
                 },
                 {
                   "name": "St. John's Red Storm",
-                  "price": -110,
-                  "point": -7.5
+                  "price": -111,
+                  "point": -16.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-12-23T21:09:07Z",
+              "last_update": "2026-12-24T02:05:18Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -110,
-                  "point": 141.0
+                  "price": -111,
+                  "point": 153.5
                 },
                 {
                   "name": "Under",
-                  "price": -110,
-                  "point": 141.0
+                  "price": -111,
+                  "point": 153.5
                 }
               ]
             }
@@ -759092,6 +758855,6 @@
       ]
     }
   ],
-  "remaining": "278",
-  "fetched_at": "2026-12-23T21:10:48.503890+00:00"
+  "remaining": "275",
+  "fetched_at": "2026-12-24T02:05:49.408371+00:00"
 }
